@@ -121,14 +121,14 @@
     {
       "name": "orbit-store-ps5",
       "filename": "orbit_store.elf",
-      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.6/orbit_store.elf",
+      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
       "source": "https://github.com/saawant12/orbit-store-ps5/releases",
-      "source_direct": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.6/orbit_store.elf",
-      "description": "Orbit Store 1.9.6 (Beta)",
-      "last_update": "2026-11-21",
-      "version": "v1.9.6",
+      "source_direct": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
+      "description": "Orbit Store 1.9.7 (Beta)",
+      "last_update": "2026-11-23",
+      "version": "v1.9.7",
       "category": "Uncategorized",
-      "checksum": "8a73e1265984589b7b8835f8b3c5c786c5edf753964dfc614687cdf57f0c7146",
+      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "icon_key": "b3ea27d8f60af93378dedb6c2bbb7d243ae147add1e289cfa9da28ebd1d3e9e8"
     }
   ]
