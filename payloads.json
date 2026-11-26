@@ -108,14 +108,14 @@
     {
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.0/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.1/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.0/kraken-mount.elf",
-      "description": "v0.4.0",
-      "last_update": "2026-11-25",
-      "version": "v0.4.0",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.1/kraken-mount.elf",
+      "description": "v0.4.1",
+      "last_update": "2026-11-26",
+      "version": "v0.4.1",
       "category": "Uncategorized",
-      "checksum": "6c778613b796039230f6690a16e4c04a76069a6b7b6c8030e292f54e904cc401",
+      "checksum": "88d39545728f4202421616a299467545afe7f9b295b636f7bd49b1f2fe1aad1d",
       "icon_key": "6a9101d613a158f2456b0f0eb00c7b467fa990f0f3fbb3192fb71b27485b4a4f"
     },
     {
@@ -130,6 +130,19 @@
       "category": "Uncategorized",
       "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
       "icon_key": "b3ea27d8f60af93378dedb6c2bbb7d243ae147add1e289cfa9da28ebd1d3e9e8"
+    },
+    {
+      "name": "NoUpdate",
+      "filename": "NoUpdate.elf",
+      "url": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
+      "source": "https://github.com/zerodayofficial/NoUpdate/releases",
+      "source_direct": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
+      "description": "NoUpdate v1.0.0",
+      "last_update": "2026-11-21",
+      "version": "v1.0.0",
+      "category": "Uncategorized",
+      "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
+      "icon_key": "a608a39b8cc09f76b9ddc8896eaf4fa44e394ee225c3dc9d7e9d7a31eaf4698f"
     }
   ]
 }
