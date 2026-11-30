@@ -26,3 +26,4 @@ github:MounirHero/PS-Play
 github:quer3q/kraken-mount
 github:saawant12/orbit-store-ps5
 github:zerodayofficial/NoUpdate
+github:EchoStretch/kstuff-ng
