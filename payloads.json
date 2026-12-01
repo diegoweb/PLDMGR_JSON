@@ -156,6 +156,19 @@
       "category": "Uncategorized",
       "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
       "icon_key": "c80a3075a7ffece8d3cfe1a056f1526cf3fb0539780e86a4b7b4f2ff2904fbfa"
+    },
+    {
+      "name": "LPZ-Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf",
+      "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf",
+      "description": "LPZ Framegen v1.2.1",
+      "last_update": "2026-12-01",
+      "version": "v1.2.1",
+      "category": "Uncategorized",
+      "checksum": "308be348f53bd73c462a4dcc2ad6401b601600c2c88959846b0da15d153dc611",
+      "icon_key": "5997a8269fa2082f4d5cfbbf3b6059e3c498db5dd1f461306142fff65c2a8fe6"
     }
   ]
 }
