@@ -160,14 +160,14 @@
     {
       "name": "LPZ-Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.5/lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
       "source": "https://github.com/Lilpez/LPZ-Framegen/releases",
-      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.5/lpz_framegen.elf",
-      "description": "LPZ Framegen v1.3.5",
-      "last_update": "2026-12-07",
-      "version": "v1.3.5",
+      "source_direct": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
+      "description": "v1.3.6",
+      "last_update": "2026-12-08",
+      "version": "v1.3.6",
       "category": "Uncategorized",
-      "checksum": "ef7e82cfd308cb46c58ec71bcfb7a8aa98c257392b0a438bc64c92999ccbfcaa",
+      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
       "icon_key": "5997a8269fa2082f4d5cfbbf3b6059e3c498db5dd1f461306142fff65c2a8fe6"
     },
     {
