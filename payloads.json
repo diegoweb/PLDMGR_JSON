@@ -30,15 +30,15 @@
     },
     {
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.14.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
+      "filename": "patchdl_0.3.15.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
-      "description": "PatchDL 0.3.14",
-      "last_update": "2026-12-09",
-      "version": "v0.3.14",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "description": "PatchDL 0.3.15",
+      "last_update": "2026-12-10",
+      "version": "v0.3.15",
       "category": "Uncategorized",
-      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
+      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
       "icon_key": "1a0974f934d9db2b3f9f3cf1a516a6478a2f9204108413cca29a12a202ca9c99"
     },
     {
@@ -108,14 +108,14 @@
     {
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
-      "description": "v0.4.4",
-      "last_update": "2026-12-02",
-      "version": "v0.4.4",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
+      "description": "v0.4.5",
+      "last_update": "2026-12-10",
+      "version": "v0.4.5",
       "category": "Uncategorized",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
+      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
       "icon_key": "b766c24fbfb24e6c8578345a298ab1d047f2ff66fc18b8fbb05d461df52bf7af"
     },
     {
