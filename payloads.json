@@ -108,14 +108,14 @@
     {
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
-      "description": "v0.4.5",
-      "last_update": "2026-12-10",
-      "version": "v0.4.5",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+      "description": "v0.5.0",
+      "last_update": "2026-12-13",
+      "version": "v0.5.0",
       "category": "Uncategorized",
-      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
+      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
       "icon_key": "b766c24fbfb24e6c8578345a298ab1d047f2ff66fc18b8fbb05d461df52bf7af"
     },
     {
