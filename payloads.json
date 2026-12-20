@@ -108,14 +108,14 @@
     {
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
-      "description": "v0.5.1",
-      "last_update": "2026-12-14",
-      "version": "v0.5.1",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
+      "description": "v0.6.0",
+      "last_update": "2026-12-19",
+      "version": "v0.6.0",
       "category": "Uncategorized",
-      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
       "icon_key": "b766c24fbfb24e6c8578345a298ab1d047f2ff66fc18b8fbb05d461df52bf7af"
     },
     {
@@ -158,43 +158,30 @@
       "icon_key": "5997a8269fa2082f4d5cfbbf3b6059e3c498db5dd1f461306142fff65c2a8fe6"
     },
     {
-      "name": "auto-mvfg120.elf",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "name": "ps5-fg-ng-1.0.0-lsfg4.elf",
+      "filename": "ps5-fg-ng-1.0.0-lsfg4.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "description": "v0.9 - one file for every console, PSSR kept on the Pro, live resolution, exact UI masks",
-      "last_update": "2026-12-04",
-      "version": "v0.9",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
+      "description": "FGNG 1.0.0: FrameGen NextGeneration replaces ps5-mvfg",
+      "last_update": "2026-12-19",
+      "version": "v1.0.0",
       "category": "Uncategorized",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
-      "icon_key": "b230c8314621bf094623414eeef822aa1b4255a9f489c7213690a63a67a9692a"
+      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
+      "icon_key": "eefdd43fe50e3011922db018dfc86b39c4fa581e2d3e63308a2043ca98afe377"
     },
     {
-      "name": "fwprobe.elf",
-      "filename": "fwprobe.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
+      "name": "ps5-fg-ng-1.0.0.elf",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
       "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
-      "description": "v0.9 - one file for every console, PSSR kept on the Pro, live resolution, exact UI masks",
-      "last_update": "2026-12-04",
-      "version": "v0.9",
+      "source_direct": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "description": "FGNG 1.0.0: FrameGen NextGeneration replaces ps5-mvfg",
+      "last_update": "2026-12-19",
+      "version": "v1.0.0",
       "category": "Uncategorized",
-      "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
-      "icon_key": "b230c8314621bf094623414eeef822aa1b4255a9f489c7213690a63a67a9692a"
-    },
-    {
-      "name": "mvfg120.elf",
-      "filename": "mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
-      "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
-      "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
-      "description": "v0.9 - one file for every console, PSSR kept on the Pro, live resolution, exact UI masks",
-      "last_update": "2026-12-04",
-      "version": "v0.9",
-      "category": "Uncategorized",
-      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
-      "icon_key": "b230c8314621bf094623414eeef822aa1b4255a9f489c7213690a63a67a9692a"
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
+      "icon_key": "eefdd43fe50e3011922db018dfc86b39c4fa581e2d3e63308a2043ca98afe377"
     }
   ]
 }
