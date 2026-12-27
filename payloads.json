@@ -57,14 +57,14 @@
     {
       "name": "ProsperoMgr",
       "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
-      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "description": "v1.2.1",
-      "last_update": "2026-11-15",
-      "version": "v1.2.1",
+      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+      "description": "v1.2.2",
+      "last_update": "2026-12-27",
+      "version": "v1.2.2",
       "category": "Uncategorized",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "icon_key": "3043651eb47c6bef0b103def21a15c4dedaf7008388c81459bce9d1e6d5391a9"
     },
     {
@@ -132,16 +132,29 @@
       "icon_key": "b3ea27d8f60af93378dedb6c2bbb7d243ae147add1e289cfa9da28ebd1d3e9e8"
     },
     {
-      "name": "kstuff-ng",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "name": "kstuff-14xx.elf",
+      "filename": "kstuff-14xx.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
-      "description": "Kstuff-NG v1.05",
-      "last_update": "2026-12-16",
-      "version": "v1.05",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "description": "Kstuff-NG v1.06",
+      "last_update": "2026-12-26",
+      "version": "v1.06",
       "category": "Uncategorized",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+      "icon_key": "c80a3075a7ffece8d3cfe1a056f1526cf3fb0539780e86a4b7b4f2ff2904fbfa"
+    },
+    {
+      "name": "kstuff.elf",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "description": "Kstuff-NG v1.06",
+      "last_update": "2026-12-26",
+      "version": "v1.06",
+      "category": "Uncategorized",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "icon_key": "c80a3075a7ffece8d3cfe1a056f1526cf3fb0539780e86a4b7b4f2ff2904fbfa"
     },
     {
