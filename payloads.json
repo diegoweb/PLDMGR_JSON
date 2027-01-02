@@ -13,7 +13,7 @@
       "version": "v1.0.2",
       "category": "Uncategorized",
       "checksum": "6ab006d92685e1ef67f9984549a5d4e8df24f6f59b2452e77c2737be6ed7df5a",
-      "icon_key": "0055d360edcba8f92835ad552898430a99a12f631df5d5e485ffd99578407469"
+      "icon_key": "0dd5a107e3e6ca404dfe3c278c203d9d1b9bffda377bfe3a9bb9fd54a7b17cc5"
     },
     {
       "name": "PS5-TabShifter",
@@ -39,7 +39,7 @@
       "version": "v0.3.22",
       "category": "Uncategorized",
       "checksum": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b",
-      "icon_key": "1a0974f934d9db2b3f9f3cf1a516a6478a2f9204108413cca29a12a202ca9c99"
+      "icon_key": "88440c75f9ec43c41d9fa9b2dec0dc86fa24e2c30259204b4328c0c1e50d04a0"
     },
     {
       "name": "OmniPad-PS5",
@@ -77,7 +77,7 @@
       "version": "v2.0.6",
       "category": "Uncategorized",
       "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
-      "icon_key": "108ffa299ec55581f2dc921351daa0b3f13bc916dc423431a69501a06da0d2da"
+      "icon_key": "e875d1534f3e8394e9719db6dc0cc0d8649f366d51959fc4694b0f0cec920811"
     },
     {
       "name": "Ghostcontrol-PS5-USB-Controller-Patcher",
@@ -90,7 +90,7 @@
       "version": "v2.2.5-beta",
       "category": "Uncategorized",
       "checksum": "9252b95bdf019f83628e454d03c15709fd2a59abf1f218e3d02f141eae1e9a19",
-      "icon_key": "8d5391c8a7163ef88b6c060edf0d18574d72b6f9c4531f6231a0a3019756ef51"
+      "icon_key": "2e09a7d7aff419f94d11b4776828b731de396fda0b40cf0ddb4537ed5ebbf1c3"
     },
     {
       "name": "PS-Play",
@@ -116,7 +116,7 @@
       "version": "v0.6.5",
       "category": "Uncategorized",
       "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
-      "icon_key": "b766c24fbfb24e6c8578345a298ab1d047f2ff66fc18b8fbb05d461df52bf7af"
+      "icon_key": "7a408cbb51af00f8389c24345d1e98ee0c04d8185edf96575f3c10188f1fa0c8"
     },
     {
       "name": "orbit-store-ps5",
@@ -142,7 +142,7 @@
       "version": "v1.06",
       "category": "Uncategorized",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
-      "icon_key": "c80a3075a7ffece8d3cfe1a056f1526cf3fb0539780e86a4b7b4f2ff2904fbfa"
+      "icon_key": "49cb88508b6428c3d47db9fa1744fa0a656bf8d646e05040adf523dd24389a90"
     },
     {
       "name": "kstuff.elf",
@@ -155,7 +155,7 @@
       "version": "v1.06",
       "category": "Uncategorized",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
-      "icon_key": "c80a3075a7ffece8d3cfe1a056f1526cf3fb0539780e86a4b7b4f2ff2904fbfa"
+      "icon_key": "49cb88508b6428c3d47db9fa1744fa0a656bf8d646e05040adf523dd24389a90"
     },
     {
       "name": "LPZ-Framegen",
@@ -181,7 +181,7 @@
       "version": "v1.0.1",
       "category": "Uncategorized",
       "checksum": "440004e937162c1edb1bcedadbc02d8006fed1320362539565e9eb4f8f8f025a",
-      "icon_key": "eefdd43fe50e3011922db018dfc86b39c4fa581e2d3e63308a2043ca98afe377"
+      "icon_key": "0536c449bf96af886eabe6386260265de6e4668d57e6de5d1d0d81aa7e980333"
     },
     {
       "name": "ps5-fg-ng-1.0.1.elf",
@@ -194,7 +194,7 @@
       "version": "v1.0.1",
       "category": "Uncategorized",
       "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
-      "icon_key": "eefdd43fe50e3011922db018dfc86b39c4fa581e2d3e63308a2043ca98afe377"
+      "icon_key": "0536c449bf96af886eabe6386260265de6e4668d57e6de5d1d0d81aa7e980333"
     }
   ]
 }
